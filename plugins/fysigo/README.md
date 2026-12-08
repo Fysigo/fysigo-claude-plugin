@@ -27,6 +27,10 @@
 - "Log my squat set: 5 x 5 at 100 kg."
 - "Rate last night's sleep and show my recovery trend."
 
+## Other AI models
+
+Some Fysigo tools pass your request on to another AI model, which writes the answer. That model is Claude, run by Anthropic and called from Fysigo's servers: it reads supplement and vial labels and supplier orders, estimates skin tone from a photo, and writes the short reason on training suggestions. A decision model run by TypeSafe may also score those suggestions; it writes no text.
+
 ## Data and permissions
 
 Every call runs as the signed-in person. Fysigo handles personal health data (training, sleep, protocols); it is only returned to you through your own session, and destructive tools ask for confirmation. See the privacy policy below.
